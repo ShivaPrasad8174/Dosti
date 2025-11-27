@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Insert title here</title>
+<style>
+
+table {
+
+	height:1000px;
+	width:100%;
+	display:flex;
+	align-items:center;
+	justify-content: space-around;
+}
+select {
+	font-size: xx-large;
+	
+}
+h1{
+	font-size: xx-large;
+	font-style: italic;
+}
+input {
+	font-size: xx-large;
+}
+
+</style>
+</head>
+<body>
+<div>
+		<div>
+			<div>
+				<form action="CoolerBooking.jsp" method="post">
+				<table> 
+				<tr>
+				<td><h1>Choose your Cooler</h1></td>
+				<td><select name="s1">
+					<option value="select">select</option>
+					<option value="LimeMintCooler">LimeMintCooler</option>
+					<option value="GingerLemonIceTea">GingerLemonIceTea</option>
+					<option value="WaterMelon">WaterMelon</option>
+					<option value="FiziMojito">FiziMojito</option>
+					<option value="MatkaLassi">MatkaLassi</option>
+					<option value="ColdCoffee">ColdCoffee</option>
+				</select>
+				</td>
+				<td><h1>Quantity</h1></td>
+				<td>
+				<select name="q1">
+				<option value="0">0</option>
+				<option value="1">1</option>
+				<option value="2">2</option>
+				<option value="3">3</option>
+				<option value="4">4</option>
+				<option value="5">5</option>
+				<option value="6">6</option>
+				<option value="7">7</option>
+				<option value="8">8</option>
+				<option value="9">9</option>
+				</select>
+				</td>
+				</tr>
+				<tr>
+				<td><h1>Choose your Milk Shake</h1></td>
+				<td><select name="s2">
+					<option value="select">select</option>
+					<option value="ChocolateShake">ChocolateShake</option>
+					<option value="StrawberryShake">StrawberryShake</option>
+					<option value="VanillaShake">VanillaShake</option>
+					<option value="OreoMilkShake">OreoMilkShake</option>
+					<option value="MangoMilkShake">MangoMilkShake</option>
+				</select>
+				</td>
+				<td><h1>Quantity</h1></td>
+				<td>
+				<select name="q2">
+				<option value="0">0</option>
+				<option value="1">1</option>
+				<option value="2">2</option>
+				<option value="3">3</option>
+				<option value="4">4</option>
+				<option value="5">5</option>
+				<option value="6">6</option>
+				<option value="7">7</option>
+				<option value="8">8</option>
+				<option value="9">9</option>
+				</select>
+				</td>
+				</tr>
+				<tr>
+				<td><h1>Choose your Premium Shake</h1></td>
+				<td><select name="s3">
+					<option value="select">select</option>
+					<option value="MulberryShake">MulberryShake</option>
+					<option value="PistaShake">PistaShake</option>
+					<option value="CalifornianShake">CalifornianShake</option>
+					<option value="ItalianShake">ItalianShake</option>
+					<option value="RoyalDates">RoyalDates</option>
+					<option value="CranberryShake">CranberryShake</option>
+					<option value="BanTheBanana">BanTheBanana</option>
+					<option value="StarBlastShake">StarBlastShake</option>
+				</select>
+				</td>
+				<td><h1>Quantity</h1></td>
+				<td>
+				<select name="q3">
+				<option value="0">0</option>
+				<option value="1">1</option>
+				<option value="2">2</option>
+				<option value="3">3</option>
+				<option value="4">4</option>
+				<option value="5">5</option>
+				<option value="6">6</option>
+				<option value="7">7</option>
+				<option value="8">8</option>
+				<option value="9">9</option>
+				</select>
+				</td>
+				</tr>
+				<tr>
+				<td><h1>Choose your Flavoured Milk</h1></td>
+				<td><select name="s4">
+					<option value="select">select</option>
+					<option value="RoseMilk">RoseMilk</option>
+					<option value="ChilledBadamMilk">ChilledBadamMilk</option>
+					
+				</select>
+				</td>
+				<td><h1>Quantity</h1></td>
+				<td>
+				<select name="q4">
+				<option value="0">0</option>
+				<option value="1">1</option>
+				<option value="2">2</option>
+				<option value="3">3</option>
+				<option value="4">4</option>
+				<option value="5">5</option>
+				<option value="6">6</option>
+				<option value="7">7</option>
+				<option value="8">8</option>
+				<option value="9">9</option>
+				</select>
+				</td>
+				</tr>
+				<tr>
+				<td><h1>Choose your Snack</h1></td>
+				<td><select name="s5">
+					<option value="select">select</option>
+					<option value="Samosa">Samosa</option>
+					<option value="FruitBiscuit">FruitBiscuit</option>
+					<option value="OsmaniaBiscuit">OsmaniaBiscuit</option>
+					
+				</select>
+				</td>
+				<td><h1>Quantity</h1></td>
+				<td>
+				<select name="q5">
+				<option value="0">0</option>
+				<option value="1">1</option>
+				<option value="2">2</option>
+				<option value="3">3</option>
+				<option value="4">4</option>
+				<option value="5">5</option>
+				<option value="6">6</option>
+				<option value="7">7</option>
+				<option value="8">8</option>
+				<option value="9">9</option>
+				</select>
+				</td>
+				</tr>
+				<tr>
+				<td><h1>Choose your Flask</h1></td>
+				<td><select name="s6">
+					<option value="select">select</option>
+					<option value="TeaFlask">TeaFlask</option>
+					
+					
+				</select>
+				</td>
+				<td><h1>Quantity</h1></td>
+				<td>
+				<select name="q6">
+				<option value="0">0</option>
+				<option value="1">1</option>
+				<option value="2">2</option>
+				<option value="3">3</option>
+				<option value="4">4</option>
+				<option value="5">5</option>
+				<option value="6">6</option>
+				<option value="7">7</option>
+				<option value="8">8</option>
+				<option value="9">9</option>
+				</select>
+				</td>
+				</tr>
+				<tr>
+				<td><h1>Choose your Tea</h1></td>
+				<td><select name="s7">
+					<option value="select">select</option>
+					<option value="DumTea">DumTea</option>
+					<option value="GingerLemonTea">GingerLemonTea</option>
+					<option value="GreenTea">GreenTea</option>
+					<option value="MasalaTea">MasalaTea</option>
+					<option value="LemonTea">LemonTea</option>
+					<option value="BadamMilk">BadamMilk</option>
+					<option value="KulladTea">KulladTea</option>
+					<option value="Coffee">Coffee</option>
+				</select>
+				</td>
+				<td><h1>Quantity</h1></td>
+				<td>
+				<select name="q7">
+				<option value="0">0</option>
+				<option value="1">1</option>
+				<option value="2">2</option>
+				<option value="3">3</option>
+				<option value="4">4</option>
+				<option value="5">5</option>
+				<option value="6">6</option>
+				<option value="7">7</option>
+				<option value="8">8</option>
+				<option value="9">9</option>
+				</select>
+				</td>
+				</tr>
+				<tr>
+				<th colspan="4"><input type="submit"></th>
+				</tr>
+				</table>
+				</form>
+			</div>
+		</div>
+</div>
+</body>
+</html>
